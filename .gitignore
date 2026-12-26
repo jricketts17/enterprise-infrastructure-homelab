@@ -1,0 +1,54 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+secrets/
+credentials/
+vault-password*
+.vault_pass*
+
+# Private documentation and backups
+private/
+backups/
+*Technical_Handoff*
+*Master_Infrastructure_Project_Plan*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.retry
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
